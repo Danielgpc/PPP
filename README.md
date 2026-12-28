@@ -8,7 +8,7 @@ Each exercise, practice, or "Try this" has its own `.cpp` file. The files are or
 
 The project is organized by chapters. Inside each chapter's directory, you'll find the solutions for the exercises, practices, and "Try this" sections.
 
-```
+```text
 /Users/danielgp/Projects/PPP/
 ├───.gitignore
 ├───glossary.txt
@@ -63,4 +63,5 @@ clang++ -std=c++23 -Iinclude "chapter 1/exercise 1.cpp" -o exercise1
 You can use `g++` in place of `clang++` if you prefer.
 
 ## Acknowledgments
+
 I wanted to express my deep appreciation for the amazing Bjarne Stroustrup's book, Programming principles and practice using C++.
