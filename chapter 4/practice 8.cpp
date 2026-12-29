@@ -1,0 +1,23 @@
+// Practice 4.8 (page 111)
+
+#include "PPPheaders.h"
+
+int main()
+{
+  try {
+    bool c = false;
+    if (c)
+      cout << "Success!\n";
+    else
+      cout << "Fail!\n";
+    return 0;
+  }
+  catch (exception& e) {
+    cerr << "Error: " << e.what() << '\n';
+    return 1;
+  }
+  catch (...) {
+    cerr << "Oops: unknown exception!\n";
+    return 2;
+  }
+}
